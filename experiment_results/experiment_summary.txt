@@ -1,0 +1,36 @@
+CartPole GA — Randomization Experiment Summary
+====================================================
+Runs per configuration : 10
+Max generations        : 100
+Total runs             : 30
+
+CONFIG: Low Randomization
+  Success rate            : 10/10 (100%)
+  Mean gens to 500        : 3.7
+  Median gens to 500      : 4.0
+  Mean final fitness      : 500.0
+  Std  final fitness      : 0.0
+  Mean wall time / run    : 0.1s
+
+CONFIG: Balanced Randomization
+  Success rate            : 9/10 (90%)
+  Mean gens to 500        : 3.9
+  Median gens to 500      : 2.0
+  Mean final fitness      : 468.0
+  Std  final fitness      : 101.2
+  Mean wall time / run    : 0.1s
+
+CONFIG: High Randomization
+  Success rate            : 8/10 (80%)
+  Mean gens to 500        : 20.8
+  Median gens to 500      : 18.0
+  Mean final fitness      : 444.3
+  Std  final fitness      : 137.2
+  Mean wall time / run    : 0.2s
+
+CONCLUSIONS
+----------------------------------------
+  Highest success rate    : Low Randomization
+  Fastest convergence     : Low Randomization (mean 3.7 gens)
+  Highest mean fitness    : Low Randomization
+  Most consistent (low σ) : Low Randomization
